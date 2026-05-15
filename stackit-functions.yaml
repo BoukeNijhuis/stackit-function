@@ -1,0 +1,13 @@
+function:
+  name: stackit-function
+  trigger: http
+  created: 2026-05-15T17:46:45Z
+  buildEnvs: []
+  envs: []
+  image: stackit-function-image
+  runtime: springboot
+  limits:
+    plan: f1
+    concurrency: 0
+project:
+  projectId: fc7a0a09-3cf7-4726-9155-60137b5d3e43
